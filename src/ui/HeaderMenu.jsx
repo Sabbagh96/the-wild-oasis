@@ -4,6 +4,8 @@ import ButtonIcon from "./ButtonIcon";
 import { HiOutlineUser } from "react-icons/hi2";
 import { useNavigate } from "react-router-dom";
 import DarkModeToggle from "./DarkModeToggle";
+import { HiArrowRightOnRectangle } from "react-icons/hi2";
+import { useUser } from "../features/authentication/useUser";
 
 const StyledHeaderMenu = styled.ul`
   display: flex;
@@ -12,19 +14,33 @@ const StyledHeaderMenu = styled.ul`
 
 function HeaderMenu() {
   const navigate = useNavigate();
+  const { isAuthenticated, isLoading } = useUser();
 
   return (
     <StyledHeaderMenu>
-      <li>
-        <ButtonIcon onClick={() => navigate("/account")}>
-          <HiOutlineUser />
-        </ButtonIcon>
-      </li>
+      {isAuthenticated && (
+        <li>
+          <ButtonIcon onClick={() => navigate("/account")}>
+            <HiOutlineUser />
+          </ButtonIcon>
+        </li>
+      )}
       <li>
         <DarkModeToggle />
       </li>
       <li>
-        <Logout />
+        {isAuthenticated ? (
+          <Logout />
+        ) : (
+          <ButtonIcon
+            disabled={isLoading}
+            onClick={() => navigate("/login")}
+            aria-label="Log in"
+            title="Log in"
+          >
+            <HiArrowRightOnRectangle />
+          </ButtonIcon>
+        )}
       </li>
     </StyledHeaderMenu>
   );
