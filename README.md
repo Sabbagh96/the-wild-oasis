@@ -45,3 +45,9 @@ Use the demo user you created with the seed SQL (or sign up and confirm the emai
 ## Credits
 
 Built while following Jonas Schmedtmann's Ultimate React Course, then extended with my own Supabase schema and booking flow.
+
+## Problems I solved
+
+**The database was undocumented.** Three SQL files (`supabase-schema.sql`, `supabase-public-preview.sql`, `supabase-availability.sql`) sat in the root with no explanation of what they do or what order to run them in, so the project could not be set up from the repository alone. The README now names each file, its order, and what it creates.
+
+**Deployment was ambiguous.** Both `vercel.json` and `netlify.toml` are present. The README now says either host works and names the two environment variables the build needs.
