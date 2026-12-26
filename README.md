@@ -3,6 +3,13 @@
 An internal dashboard for a small hotel: cabins, bookings, guests, check-ins, settings and charts, with authentication and row-level security on Supabase.
 
 
+## Live demo
+
+https://the-wild-oasis-4ocu.vercel.app/dashboard — the deployed build, with its sample data. The bookings, cabins and settings pages ask for a login.
+
+![Dashboard of the deployed demo](docs/screenshots/dashboard.png)
+*The dashboard in the deployed demo: today's activity, statistics and the sales chart.*
+
 ## Features
 
 - Email + password auth, protected routes, profile and password updates
