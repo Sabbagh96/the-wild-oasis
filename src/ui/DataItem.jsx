@@ -5,6 +5,11 @@ const StyledDataItem = styled.div`
   align-items: center;
   gap: 1.6rem;
   padding: 0.8rem 0;
+  flex-wrap: wrap;
+
+  @media (max-width: 640px) {
+    gap: 0.4rem 1rem;
+  }
 `;
 
 const Label = styled.span`

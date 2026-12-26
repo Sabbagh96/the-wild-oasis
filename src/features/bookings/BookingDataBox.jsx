@@ -49,10 +49,34 @@ const Header = styled.header`
     font-size: 2rem;
     margin-left: 4px;
   }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1.6rem;
+
+    & div:first-child {
+      font-size: 1.6rem;
+      gap: 1rem;
+    }
+
+    & p {
+      font-size: 1.4rem;
+    }
+
+    & span {
+      font-size: 1.6rem;
+    }
+  }
 `;
 
 const Section = styled.section`
   padding: 3.2rem 4rem 1.2rem;
+
+  @media (max-width: 640px) {
+    padding: 1.6rem 1.6rem 1.2rem;
+  }
 `;
 
 const Guest = styled.div`
@@ -78,6 +102,14 @@ const Price = styled.div`
 
   background-color: ${(props) =>
     props.isPaid ? "var(--color-green-100)" : "var(--color-yellow-100)"};
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1.2rem 1.4rem;
+  }
+
   color: ${(props) =>
     props.isPaid ? "var(--color-green-700)" : "var(--color-yellow-700)"};
 
@@ -96,6 +128,12 @@ const Price = styled.div`
 
 const Footer = styled.footer`
   padding: 1.6rem 4rem;
+
+  @media (max-width: 640px) {
+    padding: 1.2rem 1.6rem;
+    text-align: left;
+  }
+
   font-size: 1.2rem;
   color: var(--color-grey-500);
   text-align: right;

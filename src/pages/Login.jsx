@@ -6,11 +6,17 @@ import Heading from "../ui/Heading";
 const LoginLayout = styled.main`
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 48rem;
+  grid-template-columns: minmax(0, 48rem);
   align-content: center;
   justify-content: center;
   gap: 3.2rem;
+  padding: 4.8rem 1.6rem;
   background-color: var(--color-grey-50);
+
+  @media (max-width: 640px) {
+    padding: 3.2rem 1.6rem;
+    gap: 2.4rem;
+  }
 `;
 
 function Login() {

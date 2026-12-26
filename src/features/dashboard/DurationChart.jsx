@@ -19,6 +19,15 @@ const ChartBox = styled.div`
   padding: 2.4rem 3.2rem;
   grid-column: 3 / span 2;
 
+  @media (max-width: 1100px) {
+    grid-column: auto;
+  }
+
+  @media (max-width: 640px) {
+    grid-column: 1 / -1;
+    padding: 2rem 1.6rem;
+  }
+
   & > *:first-child {
     margin-bottom: 1.6rem;
   }

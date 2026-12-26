@@ -25,6 +25,17 @@ const StyledFormRow = styled.div`
     justify-content: flex-end;
     gap: 1.2rem;
   }
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+    align-items: start;
+
+    &:has(button) {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+  }
 `;
 
 const Label = styled.label`

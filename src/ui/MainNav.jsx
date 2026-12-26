@@ -53,9 +53,9 @@ const StyledNavLink = styled(NavLink)`
   }
 `;
 
-function MainNav() {
+function MainNav({ onNavigate }) {
   return (
-    <nav>
+    <nav onClick={onNavigate}>
       <NavList>
         <li>
           <StyledNavLink to="/dashboard">

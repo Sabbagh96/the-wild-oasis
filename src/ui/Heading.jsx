@@ -36,6 +36,20 @@ const Heading = styled.h1`
     `}
     
   line-height: 1.4;
+
+  @media (max-width: 640px) {
+    ${(props) =>
+      (props.as === "h1" || props.as === "h4") &&
+      css`
+        font-size: 2.2rem;
+      `}
+
+    ${(props) =>
+      (props.as === "h2" || props.as === "h3") &&
+      css`
+        font-size: 1.8rem;
+      `}
+  }
 `;
 
 export default Heading;

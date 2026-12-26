@@ -13,6 +13,26 @@ const StyledDashboardLayout = styled.div`
   grid-template-columns: 1fr 1fr 1fr 1fr;
   grid-template-rows: auto 34rem auto;
   gap: 2.4rem;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 1.6rem;
+
+    & > *:nth-child(n + 5) {
+      grid-column: 1 / -1;
+      grid-row: auto;
+    }
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+
+    & > * {
+      grid-column: 1 / -1;
+      grid-row: auto;
+    }
+  }
 `;
 
 function DashboardLayout() {
