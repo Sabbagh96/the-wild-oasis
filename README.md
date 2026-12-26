@@ -5,7 +5,7 @@ An internal dashboard for a small hotel: cabins, bookings, guests, check-ins, se
 
 ## Live demo
 
-https://the-wild-oasis-4ocu.vercel.app/dashboard — the deployed build, with its sample data. The bookings, cabins and settings pages ask for a login.
+https://wild-oasis-hq.vercel.app/dashboard — the deployed build, with its sample data. The bookings, cabins and settings pages ask for a login.
 
 ![Dashboard of the deployed demo](docs/screenshots/dashboard.png)
 *The dashboard in the deployed demo: today's activity, statistics and the sales chart.*
