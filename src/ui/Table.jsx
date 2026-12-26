@@ -75,7 +75,7 @@ const StyledRow = styled(CommonRow)`
 
     & > img {
       width: 100%;
-      max-width: 100%;
+      max-width: 14rem;
       height: auto;
       aspect-ratio: 3 / 2;
       object-fit: cover;
