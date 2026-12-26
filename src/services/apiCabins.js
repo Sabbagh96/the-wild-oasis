@@ -12,7 +12,9 @@ export async function getCabins() {
 }
 
 export async function createEditCabin(newCabin, id) {
-  const hasImagePath = newCabin.image?.startsWith?.(supabaseUrl);
+  const hasImagePath =
+    typeof newCabin.image === "string" &&
+    (newCabin.image.startsWith(supabaseUrl) || newCabin.image.startsWith("/"));
 
   const imageName = `${Math.random()}-${newCabin.image.name}`.replaceAll(
     "/",

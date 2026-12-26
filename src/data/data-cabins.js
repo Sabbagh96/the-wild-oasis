@@ -1,6 +1,5 @@
-import { supabaseUrl } from "../services/supabase";
-
-const imageUrl = `${supabaseUrl}/storage/v1/object/public/cabin-images/`;
+// Sample cabins ship with the app, so the demo images always load.
+const imageUrl = "/cabins/";
 
 export const cabins = [
   {
