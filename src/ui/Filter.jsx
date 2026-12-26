@@ -9,6 +9,17 @@ const StyledFilter = styled.div`
   padding: 0.4rem;
   display: flex;
   gap: 0.4rem;
+  flex-wrap: wrap;
+  max-width: 100%;
+
+  @media (max-width: 640px) {
+    width: 100%;
+
+    & button {
+      flex: 1 1 auto;
+      white-space: nowrap;
+    }
+  }
 `;
 
 const FilterButton = styled.button`
